@@ -22,6 +22,7 @@ jobs:
           # --- 1. ACCESS ORGANIZATIONS ---
           # This line tells the bot to look at repos you own, collaborate on, OR belong to as an org member
           repositories_affiliations: owner, collaborator, organization_member
+          repositories_forks: no
 
           # --- 2. AESTHETICS (Night Owl Theme) ---
           # config_theme is no longer supported
