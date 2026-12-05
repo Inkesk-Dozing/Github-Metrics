@@ -29,7 +29,7 @@ jobs:
           config_timezone: Asia/Kolkata
           config_padding: 10, 10
           # Force the order so your Custom Name (Introduction) appears FIRST
-          config_order: introduction, languages, lines, activity, community, repositories, metadata
+          config_order: introduction, lines, activity, community, repositories, metadata
           
           # Custom CSS for the Premium "Glassmorphism" Look
           extras_css: |
@@ -54,9 +54,8 @@ jobs:
           plugin_lines_history_limit: 180
           plugin_lines_repositories_limit: 0
 
-          # --- 6. LANGUAGES (ALL INCLUSIVE) ---
-          # Most Used Languages
-          plugin_languages: yes
+          # --- 6. LANGUAGES (DISABLED) ---
+          plugin_languages: no
           # Enable the Circular Graph
           #plugin_languages_indepth: yes
           # Increase timeout because it analyzes deeper (crucial for Indepth)
